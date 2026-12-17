@@ -101,8 +101,8 @@
   },
   "MARKET_미국 주식시장(미장)": {
     "status": "부정 🔴",
-    "briefing_html": "\n        🟢 <b>지난 7일 긍정 호재 (5개):</b><br>&nbsp;&nbsp;• 오라클 등 주요 기술기업의 호실적 발표 및 저가 매수세 유입에 따른 일시적 반등 시도<br>&nbsp;&nbsp;• 국채 금리 하락 안정세 및 유가 하락이 시장에 숨통을 틔워주는 요인으로 작용<br>&nbsp;&nbsp;• 일부 주요 투자 은행들의 2027년 장기 전망에서 두 자리 수 상승세 회복 가능성 제기<br>&nbsp;&nbsp;• 연방준비제도(Fed)의 금리 인상 사이클 종료 시점 및 향후 금리 인하 기대감 상존<br>&nbsp;&nbsp;• 자산 토큰화(WisdomTree 사례) 등 증권 시장의 기술적 인프라 혁신 및 아시아 연계 거래 확대<br><br>\n        🔴 <b>지난 7일 부정 리스크 (5개):</b><br>&nbsp;&nbsp;• 인공지능(AI) 관련 거품 우려 및 고평가 논란으로 인한 대규모 기술주 매도 폭탄<br>&nbsp;&nbsp;• 인플레이션 압력 지속 및 연방준비제도의 추가 금리 인상 공포로 인한 투자 심리 악화<br>&nbsp;&nbsp;• 다우존스 지수 급락 및 나스닥 3퍼센트대 하락 등 주요 지수의 급격한 조정과 변동성 확대<br>&nbsp;&nbsp;• 일부 자산가들의 자금 이탈 조짐 및 증시 고점 경계감에 따른 흉흉한 시장 신호 감지<br>&nbsp;&nbsp;• 미·중 갈등 등 트럼프 행정부의 새로운 대외 공세 가능성이 주는 정치적 불확실성<br><br>\n        🚀 <b>시장 주도/강세 테마:</b> <span style=\"color:#38bdf8; font-weight:bold;\">인공지능(AI) 연관주, 실적 호조 대형 기술주, 채권 금리 하락 수혜주</span><br>\n        📊 <b>7일 누적 뉴스 감성 지수:</b> <span class=\"highlight-val\">-75점 (인플레이션 우려, AI 거품론, 연준의 추가 금리 인상 공포가 겹치며 시장 전반에 강력한 매도세와 하락 압력이 지배적인 한 주였음)</span>\n        ",
-    "updated_at": "2026-12-16 22:30 KST"
+    "briefing_html": "\n        🟢 <b>지난 7일 긍정 호재 (5개):</b><br>&nbsp;&nbsp;• 기술주 저가 매수세 유입 및 강력한 반등 탄력 확인<br>&nbsp;&nbsp;• 오라클 등 주요 기업의 호실적 발표 및 미래 성장 기대감 지속<br>&nbsp;&nbsp;• 유가 하락 및 채권 금리 안정세로 인한 시장 부담 완화<br>&nbsp;&nbsp;• 2027년 장기 데이터를 바탕으로 한 증시 반등 및 강세장 진입 전망<br>&nbsp;&nbsp;• 규제 당국의 토큰화 등 혁신적 금융 상품 제도화(SEC 위즈덤트리 노액션 승인)<br><br>\n        🔴 <b>지난 7일 부정 리스크 (5개):</b><br>&nbsp;&nbsp;• 인공지능(AI) 관련 거품 우려 및 과도한 밸류에이션 리스크로 인한 대규모 매도세<br>&nbsp;&nbsp;• 연방준비제도(Fed)의 통화정책 전환(금리 인하 기대 후퇴) 및 인플레이션 장기화 우려<br>&nbsp;&nbsp;• 다우존스와 나스닥의 연간 상승분 반납 및 대규모 급락(서킷브레이커급 장세 연출)<br>&nbsp;&nbsp;• 은행 섹터의 장기 부진 및 기록적인 약세장 진입<br>&nbsp;&nbsp;• 미국 정부의 셧다운 가능성 등 잠재적 거시경제 및 정치적 불확실성<br><br>\n        🚀 <b>시장 주도/강세 테마:</b> <span style=\"color:#38bdf8; font-weight:bold;\">인공지능(AI) 반도체, 클라우드 실적주, 금융 자산 토큰화</span><br>\n        📊 <b>7일 누적 뉴스 감성 지수:</b> <span class=\"highlight-val\">-65점 (AI 거품론과 인플레이션 우려로 인한 급락장 연출 및 변동성 확대)</span>\n        ",
+    "updated_at": "2026-12-17 22:01 KST"
   },
   "STOCK_SPCX": {
     "reason": "최근 거시경제 인플레이션 우려와 AI 관련 변동성 확대로 주가가 단기 조정을 겪었으나, 핵심 매물대와 120일선 부근에서 지지를 테스트하고 있습니다. 대형 기관 수급이 유입되는 구간으로 리스크 관리 병행 시 매력적인 눌림목 타점이 형성되고 있습니다.",
@@ -661,14 +661,14 @@
         "🔥 Wall Street 거래대금 상위 및 빅테크/AI 핵심주"
       ]
     },
-    "updated_at": "2026-12-16 22:30 KST"
+    "updated_at": "2026-12-17 22:01 KST"
   },
   "RECOMMEND_DAYS_TRACKER": {
     "NU": {
       "days": 16,
       "last_pivot_date": "2026-10-15"
     },
-    "updated_at": "2026-12-17 08:30 KST",
+    "updated_at": "2026-12-17 22:01 KST",
     "SPCX": {
       "days": 16,
       "last_pivot_date": "2026-10-15"
@@ -678,8 +678,8 @@
       "last_pivot_date": "2026-10-15"
     },
     "NVDA": {
-      "days": 78,
-      "last_pivot_date": "2026-12-16"
+      "days": 79,
+      "last_pivot_date": "2026-12-17"
     },
     "NOK": {
       "days": 13,
@@ -694,8 +694,8 @@
       "last_pivot_date": "2026-10-01"
     },
     "TSLA": {
-      "days": 62,
-      "last_pivot_date": "2026-12-16"
+      "days": 63,
+      "last_pivot_date": "2026-12-17"
     },
     "IREN": {
       "days": 2,
@@ -762,8 +762,8 @@
       "last_pivot_date": "2026-08-20"
     },
     "AAPL": {
-      "days": 62,
-      "last_pivot_date": "2026-12-16"
+      "days": 63,
+      "last_pivot_date": "2026-12-17"
     },
     "MRNA": {
       "days": 4,
@@ -822,8 +822,8 @@
       "last_pivot_date": "2026-09-29"
     },
     "PLTR": {
-      "days": 62,
-      "last_pivot_date": "2026-12-16"
+      "days": 63,
+      "last_pivot_date": "2026-12-17"
     },
     "257720.KQ": {
       "days": 2,
@@ -874,8 +874,8 @@
       "last_pivot_date": "2026-10-12"
     },
     "AMZN": {
-      "days": 62,
-      "last_pivot_date": "2026-12-16"
+      "days": 63,
+      "last_pivot_date": "2026-12-17"
     },
     "MRVL": {
       "days": 3,
@@ -910,8 +910,8 @@
       "last_pivot_date": "2026-09-04"
     },
     "AVGO": {
-      "days": 62,
-      "last_pivot_date": "2026-12-16"
+      "days": 63,
+      "last_pivot_date": "2026-12-17"
     },
     "SUNB": {
       "days": 2,
@@ -1078,8 +1078,8 @@
       "last_pivot_date": "2026-09-28"
     },
     "META": {
-      "days": 62,
-      "last_pivot_date": "2026-12-16"
+      "days": 63,
+      "last_pivot_date": "2026-12-17"
     },
     "247540.KQ": {
       "days": 2,
@@ -1182,16 +1182,16 @@
       "last_pivot_date": "2026-10-15"
     },
     "MSFT": {
-      "days": 62,
-      "last_pivot_date": "2026-12-16"
+      "days": 63,
+      "last_pivot_date": "2026-12-17"
     },
     "AMD": {
-      "days": 62,
-      "last_pivot_date": "2026-12-16"
+      "days": 63,
+      "last_pivot_date": "2026-12-17"
     },
     "GOOGL": {
-      "days": 62,
-      "last_pivot_date": "2026-12-16"
+      "days": 63,
+      "last_pivot_date": "2026-12-17"
     },
     "277810.KQ": {
       "days": 21,
@@ -1363,7 +1363,7 @@
     "status": "NORMAL",
     "crash_count": 0,
     "recovery_count": 0,
-    "updated_at": "2026-12-17 21:30 KST"
+    "updated_at": "2026-12-17 22:01 KST"
   },
   "STOCK_403870.KQ": {
     "reason": "최근 36,000원 바닥 확인 후 거래량이 급증하며 주요 저항선을 돌파하는 장대양봉이 출현하여 추세 반전 가능성이 높습니다. 20일 이동평균선을 상향 이탈하며 안착을 시도하고 있어 현 구간은 매력적인 안전마진을 제공합니다.",
@@ -1389,7 +1389,7 @@
     "status": "NORMAL",
     "crash_count": 0,
     "recovery_count": 0,
-    "updated_at": "2026-12-17 21:30 KST"
+    "updated_at": "2026-12-17 22:01 KST"
   },
   "STOCK_AUR": {
     "reason": "오로라 이노베이션(AUR)은 자율주행 및 빅테크/AI 핵심 테크주로서 시장의 높은 관심 속에서 거래대금이 유입되고 있습니다. 현재 주가는 단기 조정을 거치며 주요 매물대와 20일선 부근에서 지지 테스트를 완료하였고, RSI 상향 및 MACD 골든크로스로 상승 모멘텀이 살아있어 매력적인 눌림목 진입 구간을 형성하고 있습니다.",
