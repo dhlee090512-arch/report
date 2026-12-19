@@ -100,9 +100,9 @@
     "updated_at": "2026-12-08 07:01 KST"
   },
   "MARKET_미국 주식시장(미장)": {
-    "status": "긍정 🟢",
-    "briefing_html": "\n        🟢 <b>지난 7일 긍정 호재 (5개):</b><br>&nbsp;&nbsp;• 연방준비제도(Fed)의 금리 정책 변화 기대감에 따른 시장 유동성 개선 전망<br>&nbsp;&nbsp;• 주요 기술주들의 실적 반등(Earnings Rally)으로 인한 투자 심리 회복<br>&nbsp;&nbsp;• 인공지능(AI) 수요 모멘텀 지속으로 인한 관련 기업 성장성 강화<br>&nbsp;&nbsp;• 기술 혁신 주도 기업들의 가파른 실적 성장세 진입<br>&nbsp;&nbsp;• 거시 경제 불확실성 완화와 함께 위험 자산 선호 심리 확산<br><br>\n        🔴 <b>지난 7일 부정 리스크 (5개):</b><br>&nbsp;&nbsp;• 연방준비제도의 금리 정책 경로에 대한 지속적인 인플레이션 경계감 존재<br>&nbsp;&nbsp;• 기술주 랠리에 따른 단기 과열 및 밸류에이션 부담 가중<br>&nbsp;&nbsp;• 인공지능(AI) 관련 투자의 과잉 공급 및 수익성 실현 우려<br>&nbsp;&nbsp;• 예상치 못한 거시 경제 지표 변동에 따른 시장 변동성 확대 가능성<br>&nbsp;&nbsp;• 글로벌 공급망 및 지정학적 리스크로 인한 잠재적 하방 압력<br><br>\n        🚀 <b>시장 주도/강세 테마:</b> <span style=\"color:#38bdf8; font-weight:bold;\">인공지능 및 빅테크 실적 장세</span><br>\n        📊 <b>7일 누적 뉴스 감성 지수:</b> <span class=\"highlight-val\">+85점 (강한 상승 모멘텀과 실적 개선 기대감이 시장을 주도하고 있음)</span>\n        ",
-    "updated_at": "2026-12-18 22:30 KST"
+    "status": "부정 🔴",
+    "briefing_html": "\n        🟢 <b>지난 7일 긍정 호재 (5개):</b><br>&nbsp;&nbsp;• 엔비디아(Nvidia) 중심의 기술주와 반도체 섹터가 강력한 상승 랠리를 주도할 때 놀라운 시장 회복력을 보임<br>&nbsp;&nbsp;• 앤트로픽(Anthropic)의 대규모 투자 유치 가능성과 트럼프 행정부의 정책적 지원 기대감 존재<br>&nbsp;&nbsp;• 톰 리(Tom Lee) 등 주요 시장 전문가들이 현재의 금리 인상 공포를 과도한 조정(Over-Correction)으로 평가하며 저가 매수 기회로 활용<br>&nbsp;&nbsp;• 주요 지수가 급락 후에도 강하게 반발 매수세가 유입되며 변동성 장세 속 역동적인 등락을 반복<br>&nbsp;&nbsp;• 일부 대형 기술주(Oracle 등)의 개별 호재와 칩 메이커들의 실적 기대감이 여전히 시장 하단을 지지<br><br>\n        🔴 <b>지난 7일 부정 리스크 (5개):</b><br>&nbsp;&nbsp;• 연방준비제도(Fed)의 매파적 통화정책 기조와 추가 금리 인상 공포가 시장 전반을 짓누름<br>&nbsp;&nbsp;• 엔비디아에 대한 규제 조사(Probe) 및 고평가 논란, 목표가 하향 조정으로 인한 AI 섹터 매도 폭탄 발생<br>&nbsp;&nbsp;• 케빈 워시(Kevin Warsh) 연준 의장의 발언 등으로 인해 장기 고금리 및 2027년까지 이어질 긴축 우려가 확산<br>&nbsp;&nbsp;• AI 랠리와 연준 리스크가 충돌하면서 월스트리트의 연간 수익률이 지워지고 변동성 지수(VIX)가 급등<br>&nbsp;&nbsp;• 모기지 금리 상승 우려, 데이터센터 정치 리스크 및 글로벌 증시(일본, 한국 코스피 등)로의 부정적 전이 현상 심화<br><br>\n        🚀 <b>시장 주도/강세 테마:</b> <span style=\"color:#38bdf8; font-weight:bold;\">인공지능(AI) 및 반도체 칩 메이커 테마</span><br>\n        📊 <b>7일 누적 뉴스 감성 지수:</b> <span class=\"highlight-val\">-65점 (연준의 추가 금리 인상 공포와 AI 섹터의 높은 변동성 및 규제 리스크가 시장을 강하게 압박하는 국면)</span>\n        ",
+    "updated_at": "2026-12-19 22:01 KST"
   },
   "STOCK_SPCX": {
     "reason": "최근 거시경제 인플레이션 우려와 AI 관련 변동성 확대로 주가가 단기 조정을 겪었으나, 핵심 매물대와 120일선 부근에서 지지를 테스트하고 있습니다. 대형 기관 수급이 유입되는 구간으로 리스크 관리 병행 시 매력적인 눌림목 타점이 형성되고 있습니다.",
@@ -661,14 +661,14 @@
         "🔥 Wall Street 거래대금 상위 및 빅테크/AI 핵심주"
       ]
     },
-    "updated_at": "2026-12-18 22:30 KST"
+    "updated_at": "2026-12-19 22:01 KST"
   },
   "RECOMMEND_DAYS_TRACKER": {
     "NU": {
       "days": 16,
       "last_pivot_date": "2026-10-15"
     },
-    "updated_at": "2026-12-19 08:30 KST",
+    "updated_at": "2026-12-19 22:01 KST",
     "SPCX": {
       "days": 16,
       "last_pivot_date": "2026-10-15"
@@ -678,8 +678,8 @@
       "last_pivot_date": "2026-10-15"
     },
     "NVDA": {
-      "days": 80,
-      "last_pivot_date": "2026-12-18"
+      "days": 81,
+      "last_pivot_date": "2026-12-19"
     },
     "NOK": {
       "days": 13,
@@ -694,8 +694,8 @@
       "last_pivot_date": "2026-10-01"
     },
     "TSLA": {
-      "days": 64,
-      "last_pivot_date": "2026-12-18"
+      "days": 65,
+      "last_pivot_date": "2026-12-19"
     },
     "IREN": {
       "days": 2,
@@ -762,8 +762,8 @@
       "last_pivot_date": "2026-08-20"
     },
     "AAPL": {
-      "days": 64,
-      "last_pivot_date": "2026-12-18"
+      "days": 65,
+      "last_pivot_date": "2026-12-19"
     },
     "MRNA": {
       "days": 4,
@@ -822,8 +822,8 @@
       "last_pivot_date": "2026-09-29"
     },
     "PLTR": {
-      "days": 64,
-      "last_pivot_date": "2026-12-18"
+      "days": 65,
+      "last_pivot_date": "2026-12-19"
     },
     "257720.KQ": {
       "days": 2,
@@ -874,8 +874,8 @@
       "last_pivot_date": "2026-10-12"
     },
     "AMZN": {
-      "days": 64,
-      "last_pivot_date": "2026-12-18"
+      "days": 65,
+      "last_pivot_date": "2026-12-19"
     },
     "MRVL": {
       "days": 3,
@@ -910,8 +910,8 @@
       "last_pivot_date": "2026-09-04"
     },
     "AVGO": {
-      "days": 64,
-      "last_pivot_date": "2026-12-18"
+      "days": 65,
+      "last_pivot_date": "2026-12-19"
     },
     "SUNB": {
       "days": 2,
@@ -1078,8 +1078,8 @@
       "last_pivot_date": "2026-09-28"
     },
     "META": {
-      "days": 64,
-      "last_pivot_date": "2026-12-18"
+      "days": 65,
+      "last_pivot_date": "2026-12-19"
     },
     "247540.KQ": {
       "days": 2,
@@ -1182,16 +1182,16 @@
       "last_pivot_date": "2026-10-15"
     },
     "MSFT": {
-      "days": 64,
-      "last_pivot_date": "2026-12-18"
+      "days": 65,
+      "last_pivot_date": "2026-12-19"
     },
     "AMD": {
-      "days": 64,
-      "last_pivot_date": "2026-12-18"
+      "days": 65,
+      "last_pivot_date": "2026-12-19"
     },
     "GOOGL": {
-      "days": 64,
-      "last_pivot_date": "2026-12-18"
+      "days": 65,
+      "last_pivot_date": "2026-12-19"
     },
     "277810.KQ": {
       "days": 21,
@@ -1363,7 +1363,7 @@
     "status": "NORMAL",
     "crash_count": 0,
     "recovery_count": 0,
-    "updated_at": "2026-12-19 21:30 KST"
+    "updated_at": "2026-12-19 22:01 KST"
   },
   "STOCK_403870.KQ": {
     "reason": "최근 36,000원 바닥 확인 후 거래량이 급증하며 주요 저항선을 돌파하는 장대양봉이 출현하여 추세 반전 가능성이 높습니다. 20일 이동평균선을 상향 이탈하며 안착을 시도하고 있어 현 구간은 매력적인 안전마진을 제공합니다.",
@@ -1389,7 +1389,7 @@
     "status": "NORMAL",
     "crash_count": 0,
     "recovery_count": 0,
-    "updated_at": "2026-12-19 21:30 KST"
+    "updated_at": "2026-12-19 22:01 KST"
   },
   "STOCK_AUR": {
     "reason": "오로라 이노베이션(AUR)은 자율주행 및 빅테크/AI 핵심 테크주로서 시장의 높은 관심 속에서 거래대금이 유입되고 있습니다. 현재 주가는 단기 조정을 거치며 주요 매물대와 20일선 부근에서 지지 테스트를 완료하였고, RSI 상향 및 MACD 골든크로스로 상승 모멘텀이 살아있어 매력적인 눌림목 진입 구간을 형성하고 있습니다.",
